@@ -10,7 +10,7 @@ const CONFIG = {
   whatsapp: "573205698416",
   // Usuario de WhatsApp que se muestra en la página (opcional).
   // Si queda vacío "  usuarioWhatsapp: "@_momentodesanar_",", se muestra "Agenda tu cita".
-  usuarioWhatsapp: "",
+  usuarioWhatsapp: "@_momentodesanar_",",
   // Mensaje que aparece escrito cuando la persona abre WhatsApp.
   mensajeWhatsapp: "Hola Sonia, me gustaría empezar mi proceso psicológico contigo.",
   // Pega aquí los enlaces completos de sus perfiles.
