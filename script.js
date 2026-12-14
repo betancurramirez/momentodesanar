@@ -7,9 +7,10 @@
 const CONFIG = {
   // Número con indicativo de país, sin +, espacios ni guiones.
   // No se muestra en la página: solo se usa dentro del enlace.
-  whatsapp: "573142955762",
-  // Usuario de WhatsApp que sí se muestra en la página.
-  usuarioWhatsapp: "@psicologa_SoniaR",
+  whatsapp: "573205698416",
+  // Usuario de WhatsApp que se muestra en la página (opcional).
+  // Si queda vacío "", se muestra "Agenda tu cita".
+  usuarioWhatsapp: "",
   // Mensaje que aparece escrito cuando la persona abre WhatsApp.
   mensajeWhatsapp: "Hola Sonia, me gustaría empezar mi proceso psicológico contigo.",
   // Pega aquí los enlaces completos de sus perfiles.
@@ -74,7 +75,7 @@ const TRAYECTORIA = [
 
   // Texto bajo cada red
   const shown = {
-    "whatsapp-text": CONFIG.usuarioWhatsapp,
+    "whatsapp-text": CONFIG.usuarioWhatsapp || "Agenda tu cita",
     "instagram-text": CONFIG.usuarioInstagram || "Sígueme",
     "tiktok-text": CONFIG.usuarioTiktok || "Sígueme"
   };
